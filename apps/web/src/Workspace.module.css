@@ -1,0 +1,6 @@
+.appShell {
+  display: flex;
+  min-height: 100vh;
+  background: #fff;
+  color: #000;
+}

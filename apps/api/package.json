@@ -1,0 +1,32 @@
+{
+  "name": "@rag-fullstack/api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.ts",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fastify/cors": "^11.3.0",
+    "@fastify/multipart": "^10.1.0",
+    "@rag-fullstack/ai": "workspace:*",
+    "@rag-fullstack/shared": "workspace:*",
+    "chalk": "^5.4.1",
+    "chromadb": "^3.5.0",
+    "dotenv": "^17.4.2",
+    "fastify": "^5.10.0",
+    "pdf-parse": "^2.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/pdf-parse": "^1.1.5",
+    "tsx": "^4.23.1",
+    "typescript": "~6.0.3"
+  }
+}
